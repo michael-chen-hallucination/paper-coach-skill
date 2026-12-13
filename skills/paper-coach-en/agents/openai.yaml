@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Coach · English"
+  short_description: "Read a paper with a worked example and a teach-back quiz"
+  default_prompt: "Use $paper-coach-en to explain this paper with a worked example, then quiz me one question at a time when I am ready."

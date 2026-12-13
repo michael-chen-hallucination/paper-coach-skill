@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Coach · 论文速读与自测"
+  short_description: "用一个小例子讲清数学或 AI 论文的方法、流程和结论，再逐题检查理解"
+  default_prompt: "用 $paper-coach 带我速读这篇论文，用一个简单例子走完关键步骤，等我读完后逐题考我。"
