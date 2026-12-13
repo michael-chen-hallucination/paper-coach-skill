@@ -1,29 +1,40 @@
-# Paper Coach · Read a paper and test your understanding
+# Paper Coach · Read across disciplines and test your understanding
 
 [简体中文](README.md)　|　**English**
 
-Give Paper Coach a paper. Work through one example by hand, close your notes, and explain the idea in your own words. The English edition answers in English by default.
+Give Paper Coach a paper. Follow one example from evidence to conclusion, close your notes, then explain the idea in your own words. The English edition answers in English by default.
 
-**[Download the English ZIP](https://github.com/michael-chen-hallucination/paper-coach-skill/releases/latest/download/paper-coach-en.zip)** · [Read two worked examples](examples/reading-notes.en.md) · [View the skill instructions](skills/paper-coach-en/SKILL.md)
+**[Download the English ZIP](https://github.com/michael-chen-hallucination/paper-coach-skill/releases/latest/download/paper-coach-en.zip)** · [Five worked examples](examples/reading-notes.en.md) · [Skill instructions](skills/paper-coach-en/SKILL.md)
 
 ## Read your first paper
 
 After installation, type `@` in a ChatGPT conversation that supports skills and select **Paper Coach · English**. In Codex CLI, type `$paper-coach-en`. Attach a PDF or give the skill a link, arXiv ID, DOI, or title.
 
 ```text
-@paper-coach-en https://arxiv.org/abs/1706.03762
+@paper-coach-en https://doi.org/10.1103/PhysRevLett.116.061102
+What did the detectors measure? How did the authors infer the masses of the two black holes?
 ```
 
 ```text
-$paper-coach-en arXiv:1907.00847 I know linear algebra. Show me on a square why one extra vertex matters.
+$paper-coach-en 10.1371/journal.pone.0185809 Show me how biomass can change even when the insect count stays the same.
 ```
 
 A typical brief takes 300–500 words. It covers the problem, contribution, method, workflow, a worked example, and the limits of the conclusion. It points you to the part of the paper worth reading next. If only the abstract is available, the brief flags what still needs checking.
 
-| Paper type | What to look for | Follow-up question |
+## Start with the claim
+
+You can skip choosing a discipline. Paper Coach follows the evidence for each claim. A study that predicts molecular properties with machine learning can raise two separate questions. Does the model generalize to new molecules? Did anyone check its predictions against independent measurements?
+
+| Field and example | What to look for | Follow-up question |
 | --- | --- | --- |
-| AI and machine learning | Training, inference, baselines, metrics, and ablations | Which comparison isolates the effect of this component? |
-| Mathematics and theory | Hypotheses, key lemmas, proof steps, and boundary cases | Which step would fail if we dropped this assumption? |
+| [Physics · Gravitational waves](examples/reading-notes.en.md#physics) | Observables, models, units, and uncertainty | Which quantity was inferred from the waveform? |
+| [Biology · Flying insects](examples/reading-notes.en.md#biology) | Sampling, outcomes, replication, and scope | Can the trend tell us what caused it? |
+| [Chemistry · C₆₀](examples/reading-notes.en.md#chemistry) | Composition, structure, properties, and measurements | Can the mass spectrum distinguish all candidate structures? |
+| [AI · Transformer](examples/reading-notes.en.md#ai) | Training, inference, baselines, and ablations | Which comparison isolates this component's effect? |
+| [Mathematics · Sensitivity Conjecture](examples/reading-notes.en.md#math) | Assumptions, lemmas, and boundary cases | Which proof step would fail without this assumption? |
+| Social science and observational studies | Sampling, comparisons, and confounding | What could affect both variables? |
+| Qualitative work and humanities | Sources, context, and interpretation | Could the same passage support another reading? |
+| Reviews and meta-analyses | Scope, study selection, and heterogeneity | Is pooling these results justified? |
 
 ## When you finish, say “Quiz me”
 

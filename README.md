@@ -1,29 +1,40 @@
-# Paper Coach · 论文速读与自测
+# Paper Coach · 跨学科论文速读与自测
 
 **简体中文**　|　[English](README.en.md)
 
-给出一篇论文，先用一个能手算的小例子理解关键方法，再合上笔记，用自己的话讲给 Paper Coach 听。默认使用简体中文，保留关键英文术语。
+给出一篇论文，Paper Coach 会用一个小例子讲清作者怎样从证据走到结论。读完后合上笔记，用自己的话讲一遍。默认使用简体中文，保留关键英文术语。
 
-**[下载中文版 ZIP](https://github.com/michael-chen-hallucination/paper-coach-skill/releases/latest/download/paper-coach.zip)**　·　[查看两篇完整示例](examples/reading-notes.md)　·　[查看技能说明](skills/paper-coach/SKILL.md)
+**[下载中文版 ZIP](https://github.com/michael-chen-hallucination/paper-coach-skill/releases/latest/download/paper-coach.zip)**　·　[五篇试读](examples/reading-notes.md)　·　[技能说明](skills/paper-coach/SKILL.md)
 
 ## 开始阅读
 
 安装后，在支持技能的 ChatGPT 对话中输入 `@` 选择 Paper Coach，在 Codex CLI 中输入 `$paper-coach`。可以上传 PDF，或提供原文链接、arXiv 编号、DOI 或标题。
 
 ```text
-@paper-coach https://arxiv.org/abs/1706.03762
+@paper-coach https://doi.org/10.1103/PhysRevLett.116.061102
+探测器直接测到了什么？两颗黑洞的质量又是怎么推出来的？
 ```
 
 ```text
-$paper-coach arXiv:1907.00847 我学过线性代数。请用正方形解释为什么要多选一个点。
+$paper-coach 10.1371/journal.pone.0185809 请用一个例子讲清生物量和个体数量的区别。
 ```
 
 默认笔记用约 500–900 个汉字讲清问题、贡献、方法、整体流程、例子和结论，并标出值得回看的原文位置。只有摘要可读时，会说明哪些内容仍需正文确认。
 
-| 论文类型 | 重点看什么 | 可以怎样追问 |
+## 不用提前选学科
+
+Paper Coach 会沿着论文的主张找证据。交叉研究可以同时用几种读法。例如，用机器学习预测分子性质时，先看模型能否准确预测新分子，再看作者有没有独立测量来确认预测。
+
+| 领域与示例 | 重点看什么 | 可以怎样追问 |
 | --- | --- | --- |
-| AI 与机器学习 | 训练与推理、基线、指标和消融实验 | 哪个对照实验能说明这个模块有用？ |
-| 数学与理论 | 定理条件、关键引理、证明步骤和边界情形 | 去掉这个假设后，证明的哪一步会失效？ |
+| [物理 · 引力波](examples/reading-notes.md#physics) | 观测量、模型、单位和不确定性 | 哪个量是由波形推断的？ |
+| [生物 · 飞虫生物量](examples/reading-notes.md#biology) | 样本、指标、独立重复和推广范围 | 这个趋势能解释原因吗？ |
+| [化学 · C₆₀](examples/reading-notes.md#chemistry) | 组成、结构、性质与测量证据 | 质谱能区分所有候选结构吗？ |
+| [AI · Transformer](examples/reading-notes.md#ai) | 训练与推理、基线和消融实验 | 哪个对照能单独检验这个模块？ |
+| [数学 · 敏感度猜想](examples/reading-notes.md#math) | 定理条件、关键引理和边界情形 | 去掉这个假设后，证明哪一步会失效？ |
+| 社会科学与观察研究 | 抽样、比较组和混杂因素 | 哪些因素可能同时影响两者？ |
+| 定性研究与人文 | 材料来源、语境和解释 | 同一段史料能否支持另一种读法？ |
+| 综述与荟萃分析 | 文献范围、选择标准和研究差异 | 把这些结果合在一起是否合理？ |
 
 ## 读完后，回复「考我」
 
